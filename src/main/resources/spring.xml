@@ -1,0 +1,19 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="student" class="org.example.Student" autowire="byType">
+        <!--        <property name="roll" value="90"/>-->
+        <!--<constructor-arg value="10"/>-->
+
+        <!--        <property name="fullStack" ref="full"></property>-->
+        <constructor-arg ref="full"/>
+    </bean>
+
+    <!--    <bean id="student1" class="org.example.Student"></bean>-->
+    <bean id="full" class="org.example.FullStack"></bean>
+    <bean id="comp" class="org.example.Angular" primary="true"  ></bean>
+
+
+</beans>
